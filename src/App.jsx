@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, ArrowRight, Shield, Zap, Layers, Github, Twitter, TerminalSquare } from 'lucide-react';
+import { Sparkles, ArrowRight, Shield, Zap, Layers, TerminalSquare } from 'lucide-react';
 import './App.css';
 
 function App() {
@@ -123,8 +123,8 @@ function App() {
           </div>
           <p className="footer-text">© 2026 Aurora Framework. Open Source.</p>
           <div className="nav-links" style={{ gap: '1rem' }}>
-            <a href="#"><Github size={20} /></a>
-            <a href="#"><Twitter size={20} /></a>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
           </div>
         </div>
       </footer>
